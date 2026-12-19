@@ -1,0 +1,72 @@
+# Privacy Policy
+
+**Canopy Trace**
+Last updated: December 19, 2026
+
+---
+
+## Who we are
+
+Canopy Trace is a mobile application developed to help commercial growers diagnose and understand what changed before plant symptoms appeared. The app is published by the individual developer behind Canopy Trace.
+
+Contact: doylejack18@gmail.com
+
+---
+
+## What we collect right now
+
+**Currently, Canopy Trace does not collect, transmit, or store any personal information.**
+
+All data you bring into the app — CSV irrigation records, sensor readings, zone configurations, and crop journal entries — is processed entirely on your device. Nothing is uploaded to a server. Nothing is shared with third parties. When you close the app, locally created journal entries are cleared from memory. No account is required to use the app.
+
+The only exception is your App Store subscription status, which is managed entirely by Apple through StoreKit. We never see your payment details.
+
+---
+
+## How we may use your data in the future
+
+Canopy Trace is building toward a connected platform. In future versions, we may offer optional cloud features — such as syncing your crop journal across devices, sharing diagnostic reports with agronomists, or contributing anonymized data to improve the app's recommendations.
+
+**If and when that changes:**
+
+- We will update this policy before any such feature ships.
+- Cloud or data-sharing features will be strictly opt-in.
+- You will be shown a clear explanation of what is collected and why before you are asked to consent.
+- Anonymized agronomic data (irrigation volumes, sensor readings, symptom patterns) may be used to improve app recommendations. This data would never include your name, location, or any information that identifies you personally without your explicit consent.
+
+We will never sell your data to third parties.
+
+---
+
+## Third-party services
+
+| Service | Purpose | Their policy |
+|---|---|---|
+| Apple App Store / StoreKit | Subscription billing | https://www.apple.com/legal/privacy/ |
+| Apple TestFlight | Beta distribution (dev builds only) | https://www.apple.com/legal/privacy/ |
+
+We do not use advertising networks, analytics SDKs, or crash reporting services that phone home to third parties.
+
+---
+
+## Children
+
+Canopy Trace is designed for professional growers and agricultural operators. It is not directed at children under 13 and we do not knowingly collect data from anyone under 13.
+
+---
+
+## Your rights
+
+Because we do not currently collect personal data, there is nothing to access, correct, or delete. If that changes in a future version, we will provide in-app controls and a process to request deletion.
+
+---
+
+## Changes to this policy
+
+We will post updates to this page and update the "Last updated" date at the top. Continued use of the app after a material change constitutes acceptance of the updated policy.
+
+---
+
+## Contact
+
+Questions about this policy? Email us at doylejack18@gmail.com.
